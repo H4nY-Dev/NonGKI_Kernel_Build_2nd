@@ -15,8 +15,8 @@ env:
   KERNEL_SOURCE : "https://codeberg.org/hadad/android_kernel_xiaomi_onclite.git"
   KERNEL_BRANCH : "lineage-24.0"
 
-  CLANG_SOURCE : "https://github.com/kdrag0n/proton-clang.git"
-  CLANG_BRANCH : "master"
+  CLANG_SOURCE : "https://github.com/onclite/proton-clang.git"
+  CLANG_BRANCH : "20210123"
 
   GCC_GNU : false
   GCC_64_SOURCE : "https://android.googlesource.com/platform/prebuilts/gcc/linux-x86/aarch64/aarch64-linux-android-4.9.git"
