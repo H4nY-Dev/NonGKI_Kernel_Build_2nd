@@ -63,6 +63,7 @@ runs:
 
           if [[ -n "${CLANG_SOURCE:-}" ]]; then
             export PATH="$GITHUB_WORKSPACE/clang-custom/bin:$PATH"
+            export COMPILER_PATH="/usr/bin"
           fi
 
           if [[ "$build_clang" == "true" ]]; then
