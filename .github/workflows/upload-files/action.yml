@@ -30,3 +30,10 @@ runs:
         archive: false
         if-no-files-found: error
         retention-days: 1
+            - name: Upload Raw Kernel Image
+      uses: actions/upload-artifact@v7
+      with:
+        name: onclite-raw-kernel
+        path: device_kernel/out/arch/arm64/boot/Image
+        if-no-files-found: error
+        retention-days: 7
