@@ -10,8 +10,7 @@ env:
   DEVICE_CODENAME : "onclite"
 
   CUSTOM_CMDS : "CLANG_TRIPLE=aarch64-linux-gnu-"
-  EXTRA_CMDS : "LD=ld.lld LLVM_IAS=0"
-
+  EXTRA_CMDS : "LD=ld.lld LLVM_IAS=0 HOSTCC=/usr/bin/gcc HOSTCXX=/usr/bin/g++"
   KERNEL_SOURCE : "https://codeberg.org/hadad/android_kernel_xiaomi_onclite.git"
   KERNEL_BRANCH : "lineage-24.0"
 
